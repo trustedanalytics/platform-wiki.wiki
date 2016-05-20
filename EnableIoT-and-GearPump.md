@@ -1,1 +1,0 @@
-Documentation to be moved from https://github.com/trustedanalytics/platform-wiki/wiki/Apache-Gearpump 
