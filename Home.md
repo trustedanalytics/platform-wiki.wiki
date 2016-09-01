@@ -1,4 +1,4 @@
-## Please use the wiki pages of TAP releases
+## Please use the Wiki pages for your TAP release
 
 * [Release 0.7 (Latest)](https://github.com/trustedanalytics/platform-wiki-0.7/wiki)
 
